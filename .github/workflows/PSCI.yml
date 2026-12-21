@@ -24,11 +24,6 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v3
 
-      - name: PowerShell Module Cache
-        uses: microsoft/setup-powershell@v2
-        with:
-          powershell-version: latest
-
       - name: Restore PSScriptAnalyzer and Pester
         shell: pwsh
         run: |
